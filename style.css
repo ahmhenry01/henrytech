@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;box-sizing: border-box;
+    text-decoration: none;
+}
+nav{
+    background-color: rgba(42, 22, 61, 0.658);
+}
+nav ul{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+}
+h2{
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: capitalize;
+}
+span{
+    color: red;
+    font-size: 48px;
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+ul a li{
+    list-style: none;
+    font-size: 40px;
+    top: 0;
+    right: 0;
+    margin-left: 70rem;
+    text-transform: capitalize;
+}
+
+        /* form */
+input{
+    padding: 20px;
+    padding-right: 10rem;
+    margin: 10px;
+    font-size: 20px;
+    border-radius: 12px;
+    background-color:  rgba(134, 68, 134, 0.438);
+    border: 2px solid rgb(48, 38, 48);
+    transition: 1s;
+}
+h3{
+    font-size: 25px;
+    text-transform: capitalize;
+}
+.container{
+    border: 3px solid blueviolet;
+    width: 500px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    background-color: rgba(134, 68, 134, 0.726);
+}
+::placeholder{
+    font-size: 20px;
+    color: #fff;
+    text-transform: capitalize;
+}
+input:hover{
+    background-color: #dfdfdf;
+}
+.check{
+    display: flex;
+}
+p{
+    margin-top: 5px;
+}
+button{
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    transition: 1s;
+}
+button:hover{
+    background-color: rgba(21, 21, 90, 0.596);
+}
